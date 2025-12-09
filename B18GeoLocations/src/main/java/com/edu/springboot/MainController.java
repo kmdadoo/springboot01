@@ -22,7 +22,7 @@ public class MainController
 	}
 	
 	//구글맵 연동을 위한 API 키(구글 클라우드 콘솔에서 발급)
-	private static final String apiKey = "AIzaSyDk7yQTzqQDom7eiy8uX9CwgsKhojgZ0dA";
+	private static final String apiKey = "개인키 입력";
 	
 	//내 위치의 위도, 경도 알아내기 
 	@GetMapping("/01GeoLocation.do")
